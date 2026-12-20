@@ -11,8 +11,8 @@ Final-year Informatics student at Universitas Siber Asia, based in Purbalingga, 
 
 ## Selected projects
 
-- [**php-CRUD**](https://github.com/miftahnurul/php-CRUD) — inventory management web app with PHP, MySQL, and Bootstrap 5
-- [**WINGHOUSEESTATE**](https://github.com/miftahnurul/WINGHOUSEESTATE) — property landing page built with HTML and CSS
+- [**php-crud-inventory**](https://github.com/miftahnurul/php-crud-inventory) — inventory management web app with PHP, MySQL, and Bootstrap 5
+- [**wing-house-estate**](https://github.com/miftahnurul/wing-house-estate) — property landing page built with HTML and CSS
 
 ## Tools
 
