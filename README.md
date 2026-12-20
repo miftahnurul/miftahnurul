@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Miftah Nurul Khoiri 👋
 
-<!--
-**miftahnurul/miftahnurul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Informatics student at Universitas Siber Asia, based in Purbalingga, Indonesia. I build practical AI automation and web projects, and my thesis explores an n8n-based AI agent with RAG for a public-service chatbot.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI agents and workflow automation with **n8n**
+- Retrieval-Augmented Generation (**RAG**) for chatbots
+- Web development with **JavaScript**, **PHP**, and **MySQL**
+- Exploring **Supabase** and **Docker**
+
+## Selected projects
+
+- [**php-CRUD**](https://github.com/miftahnurul/php-CRUD) — inventory management web app with PHP, MySQL, and Bootstrap 5
+- [**WINGHOUSEESTATE**](https://github.com/miftahnurul/WINGHOUSEESTATE) — property landing page built with HTML and CSS
+
+## Tools
+
+`n8n` · `JavaScript` · `Python (basic)` · `PHP` · `MySQL` · `Supabase` · `GitHub` · `Docker (basic)`
+
+## Certificates
+
+- Gemini Academy for Higher Education — Google for Education / Paideia (2026)
+- Gemini Certified University Students TOT participant — Universitas Siber Asia (2026)
