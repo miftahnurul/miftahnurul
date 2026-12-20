@@ -9,15 +9,20 @@ Final-year Informatics student at Universitas Siber Asia, based in Purbalingga, 
 - Web development with **JavaScript**, **PHP**, and **MySQL**
 - Exploring **Supabase** and **Docker**
 
-## Selected projects
+## Featured projects
 
 - [**n8n-public-service-rag-chatbot**](https://github.com/miftahnurul/n8n-public-service-rag-chatbot) — sanitized n8n RAG chatbot template using Supabase, Gemini, Cohere, and Meta Messenger
+- [**calculate-date-android**](https://github.com/miftahnurul/calculate-date-android) — Android date-difference calculator built with Kotlin
 - [**php-crud-inventory**](https://github.com/miftahnurul/php-crud-inventory) — inventory management web app with PHP, MySQL, and Bootstrap 5
+
+## Earlier projects
+
+- [**ecommerce-frontend-2022**](https://github.com/miftahnurul/ecommerce-frontend-2022) — static multi-page e-commerce frontend built with HTML and Tailwind CSS
 - [**wing-house-estate**](https://github.com/miftahnurul/wing-house-estate) — property landing page built with HTML and CSS
 
 ## Tools
 
-`n8n` · `JavaScript` · `Python (basic)` · `PHP` · `MySQL` · `Supabase` · `GitHub` · `Docker (basic)`
+`n8n` · `JavaScript` · `Python (basic)` · `PHP` · `MySQL` · `Kotlin` · `Android Studio` · `Tailwind CSS` · `Supabase` · `GitHub` · `Docker (basic)`
 
 ## Certificates
 
