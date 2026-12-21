@@ -77,6 +77,21 @@ A full-stack dashboard for planning Facebook Page content, managing drafts, orga
 <p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="36" height="36"><br>
 <sub>Kotlin · Android Studio · GitHub</sub></p>
 
+**Digital marketing**
+
+<p><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/meta-color.svg" alt="Meta Ads" title="Meta Ads" width="36" height="36"><br>
+<sub>Meta Ads</sub></p>
+
+**Business applications**
+
+<p><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/odoo.svg" alt="Odoo" title="Odoo" width="36" height="36"><br>
+<sub>Odoo</sub></p>
+
+**Creative tools**
+
+<p><img src="https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/capcut.svg" alt="CapCut" title="CapCut" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/blender/blender-original.svg" alt="Blender" title="Blender" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/canva/canva-original.svg" alt="Canva" title="Canva" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="36" height="36"><br>
+<sub>CapCut · Blender · Canva · Figma</sub></p>
+
 **Currently exploring**
 
 <p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"><br>
