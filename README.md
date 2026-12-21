@@ -41,6 +41,8 @@ An n8n workflow template that retrieves information from a document knowledge ba
 
 A full-stack dashboard for planning Facebook Page content, managing drafts, organizing a scheduled post queue, and generating quote-card previews.
 
+![A Facebook Page draft receives a date and time and moves to the Scheduled queue.](./assets/fb-auto-manager.svg)
+
 **Highlights:** content bank, reply templates, activity logs, and SQLite persistence.  
 **Built with:** `React` `Node.js` `Express` `SQLite` `Tailwind CSS`
 
