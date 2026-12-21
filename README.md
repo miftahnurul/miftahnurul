@@ -2,7 +2,14 @@
 
 ## About me
 
-I build web applications and automate everyday tasks. My interests also include design and digital media.
+I build AI automation that turns ideas and direction into real solutions. My focus is practical systems for everyday work: n8n workflows, RAG chatbots that answer from a document knowledge base, and web dashboards that keep content and operations organized.
+
+## What I can build
+
+- **RAG chatbots** — document-based question answering with retrieval, reranking, and conversation memory
+- **Workflow automation** — n8n flows that connect forms, spreadsheets, APIs, and messaging channels
+- **Web dashboards & internal tools** — React, Node.js, Express, and SQLite/MySQL apps for managing content and data
+- **Landing pages & frontends** — responsive HTML, Tailwind CSS, and JavaScript pages
 
 ## Featured projects
 
