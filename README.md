@@ -55,18 +55,32 @@ A full-stack dashboard for planning Facebook Page content, managing drafts, orga
 | [E-commerce Frontend](https://github.com/miftahnurul/ecommerce-frontend-2022) | A static, multi-page storefront | HTML · Tailwind CSS |
 | [Wing House Estate](https://github.com/miftahnurul/wing-house-estate) | A property landing page | HTML · CSS |
 
-## Technologies & tools
+## Skills
 
-| Area | Tools I use |
-| --- | --- |
-| AI & automation | n8n · RAG workflows |
-| Frontend | JavaScript · React · HTML · CSS · Tailwind CSS · Bootstrap |
-| Backend | Node.js · Express · PHP |
-| Databases | MySQL · SQLite |
-| Mobile | Kotlin · Android Studio |
-| Development | GitHub |
+**AI & automation · RAG workflows**
 
-**Currently exploring:** Supabase · Docker (basic) · Python (basic)
+<p><img src="https://raw.githubusercontent.com/simple-icons/simple-icons/53e3bf3d278b81d35490e74e0ba2d73bdf2f1227/icons/n8n.svg" alt="n8n" title="n8n" width="36" height="36"><br>
+<sub>n8n</sub></p>
+
+**Frontend**
+
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" alt="React" title="React" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36"><br>
+<sub>HTML · CSS · JavaScript · React · Tailwind CSS · Bootstrap</sub></p>
+
+**Backend & databases**
+
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/express/express-original.svg" alt="Express" title="Express" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/php/php-original.svg" alt="PHP" title="PHP" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36"><br>
+<sub>Node.js · Express · PHP · MySQL · SQLite</sub></p>
+
+**Mobile & development tools**
+
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="36" height="36"><br>
+<sub>Kotlin · Android Studio · GitHub</sub></p>
+
+**Currently exploring**
+
+<p><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36"> &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"><br>
+<sub>Supabase · Docker · Python</sub></p>
 
 ## Certificates & training
 
