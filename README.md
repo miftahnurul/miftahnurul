@@ -1,36 +1,16 @@
-<div align="center">
-
 # Hi, I'm Miftah Nurul Khoiri
-
-![Animated n8n workflow with webhook routing, an AI agent, chat memory, and document retrieval](./assets/chatbot-flow.svg)
-
-### Building practical AI automation & web applications
-
-**Universitas Siber Asia**  
-Based in **Purbalingga, Indonesia**
-
-**AI Agents · Workflow Automation · Full-stack Development**
-
-[Explore my projects](#featured-projects) · [View my repositories](https://github.com/miftahnurul?tab=repositories)
-
-</div>
-
----
 
 ## About me
 
-I build practical projects that connect AI, automation, and web development. My current focus is creating chatbots that retrieve answers from a knowledge base and workflows that connect the tools behind them.
-
-- My thesis explores an **n8n-based AI agent with Retrieval-Augmented Generation (RAG)** for a public-service chatbot.
-- I work with **n8n** to build AI agents and automate workflows.
-- I build web applications with **React, Node.js, PHP, and SQL databases**.
-- I'm exploring **Supabase and Docker**, and developing my Python fundamentals.
+I build web applications and automate everyday tasks. My interests also include design and digital media.
 
 ## Featured projects
 
 ### [Public Service RAG Chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
 An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
+
+![Animated n8n workflow for document indexing, retrieval, and Messenger replies](./assets/chatbot-flow.svg)
 
 **Highlights:** document ingestion, vector search, reranking, and conversation memory.  
 **Built with:** `n8n` `Gemini` `Supabase` `Cohere` `PostgreSQL` `Meta Messenger`
@@ -48,7 +28,7 @@ A full-stack dashboard for planning Facebook Page content, managing drafts, orga
 
 > Public portfolio edition. The publishing integration is disabled.
 
-### More things I've built
+### Other projects
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
@@ -102,12 +82,4 @@ A full-stack dashboard for planning Facebook Page content, managing drafts, orga
 ## Certificates & training
 
 - **Gemini Academy for Higher Education** — Google for Education / Paideia, 2026
-- **Gemini Certified University Students TOT** — participant, Universitas Siber Asia, 2026
-
----
-
-<div align="center">
-
-Thanks for visiting — explore the repositories to see what I'm building.
-
-</div>
+- **Gemini Certified University Students TOT** — participant, 2026
