@@ -1,31 +1,80 @@
+<div align="center">
+
 # Hi, I'm Miftah Nurul Khoiri 👋
 
-Final-year Informatics student at Universitas Siber Asia, based in Purbalingga, Indonesia. I build practical AI automation and web projects, and my thesis explores an n8n-based AI agent with RAG for a public-service chatbot.
+### Building practical AI automation & web applications
 
-## What I'm working on
+Final-year Informatics student at **Universitas Siber Asia**  
+Based in **Purbalingga, Indonesia** 🇮🇩
 
-- AI agents and workflow automation with **n8n**
-- Retrieval-Augmented Generation (**RAG**) for chatbots
-- Full-stack web development with **React**, **Node.js**, **PHP**, and **MySQL**
-- Exploring **Supabase** and **Docker**
+**AI Agents · Workflow Automation · Full-stack Development**
 
-## Featured projects
+[Explore my projects](#-featured-projects) · [View my repositories](https://github.com/miftahnurul?tab=repositories)
 
-- [**n8n-public-service-rag-chatbot**](https://github.com/miftahnurul/n8n-public-service-rag-chatbot) — sanitized n8n RAG chatbot template using Supabase, Gemini, Cohere, and Meta Messenger
-- [**fb-auto-manager**](https://github.com/miftahnurul/fb-auto-manager) — full-stack Facebook content planning dashboard built with React, Express, and SQLite (sanitized public edition)
-- [**calculate-date-android**](https://github.com/miftahnurul/calculate-date-android) — Android date-difference calculator built with Kotlin
-- [**php-crud-inventory**](https://github.com/miftahnurul/php-crud-inventory) — inventory management web app with PHP, MySQL, and Bootstrap 5
-- [**ecommerce-frontend-2022**](https://github.com/miftahnurul/ecommerce-frontend-2022) — static multi-page e-commerce frontend built with HTML and Tailwind CSS
+</div>
 
-## Earlier projects
+---
 
-- [**wing-house-estate**](https://github.com/miftahnurul/wing-house-estate) — property landing page built with HTML and CSS
+## 👨‍💻 About me
 
-## Tools
+I build practical projects that connect AI, automation, and web development. My current focus is creating chatbots that retrieve answers from a knowledge base and workflows that connect the tools behind them.
 
-`n8n` · `JavaScript` · `React` · `Node.js` · `Express` · `SQLite` · `Python (basic)` · `PHP` · `MySQL` · `Kotlin` · `Android Studio` · `Tailwind CSS` · `Supabase` · `GitHub` · `Docker (basic)`
+- 🎓 My thesis explores an **n8n-based AI agent with Retrieval-Augmented Generation (RAG)** for a public-service chatbot.
+- ⚙️ I work with **n8n** to build AI agents and automate workflows.
+- 🌐 I build web applications with **React, Node.js, PHP, and SQL databases**.
+- 🌱 I'm exploring **Supabase and Docker**, and developing my Python fundamentals.
 
-## Certificates
+## 🚀 Featured projects
 
-- Gemini Academy for Higher Education — Google for Education / Paideia (2026)
-- Gemini Certified University Students TOT participant — Universitas Siber Asia (2026)
+### 🤖 [Public Service RAG Chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
+
+An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
+
+**Highlights:** document ingestion, vector search, reranking, and conversation memory.  
+**Built with:** `n8n` `Gemini` `Supabase` `Cohere` `PostgreSQL` `Meta Messenger`
+
+> Published as a sanitized portfolio template; deployment requires your own credentials and configuration.
+
+### 📋 [FB Auto Manager](https://github.com/miftahnurul/fb-auto-manager)
+
+A full-stack dashboard for planning Facebook Page content, managing drafts, organizing a scheduled post queue, and generating quote-card previews.
+
+**Highlights:** content bank, reply templates, activity logs, and SQLite persistence.  
+**Built with:** `React` `Node.js` `Express` `SQLite` `Tailwind CSS`
+
+> Public portfolio edition. The publishing integration is disabled.
+
+### More things I've built
+
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [Android Date Calculator](https://github.com/miftahnurul/calculate-date-android) | Calculates the difference between dates | Kotlin · Android Studio |
+| [Inventory Management](https://github.com/miftahnurul/php-crud-inventory) | A web app for managing inventory with CRUD operations | PHP · MySQL · Bootstrap 5 |
+| [E-commerce Frontend](https://github.com/miftahnurul/ecommerce-frontend-2022) | A static, multi-page storefront | HTML · Tailwind CSS |
+| [Wing House Estate](https://github.com/miftahnurul/wing-house-estate) | A property landing page | HTML · CSS |
+
+## 🛠️ Technologies & tools
+
+| Area | Tools I use |
+| --- | --- |
+| AI & automation | n8n · RAG workflows |
+| Frontend | JavaScript · React · HTML · CSS · Tailwind CSS · Bootstrap |
+| Backend | Node.js · Express · PHP |
+| Databases | MySQL · SQLite |
+| Mobile | Kotlin · Android Studio |
+| Development | GitHub |
+
+**Currently exploring:** Supabase · Docker (basic) · Python (basic)
+
+## 📜 Certificates & training
+
+- **Gemini Academy for Higher Education** — Google for Education / Paideia, 2026
+- **Gemini Certified University Students TOT** — participant, Universitas Siber Asia, 2026
+
+---
+
+<div align="center">
+
+Thanks for visiting — explore the repositories to see what I'm building.
+
+</div>
