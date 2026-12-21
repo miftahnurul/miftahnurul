@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="326" viewBox="0 0 760 326" role="img" aria-labelledby="title desc">
+<title id="title">FB Auto Manager content planner</title>
+<desc id="desc">A draft for a weekend update gets a date and time, then moves into the Scheduled queue.</desc>
+<style>
+text{font-family:system-ui,sans-serif;fill:#e6edf3}.muted{fill:#a5afbb}.small{font-size:14px}.label{font-size:17px;font-weight:600}
+.card{transform:translate(386px,145px);animation:move 8s ease-in-out infinite}
+.selected,.done{opacity:1}.empty,.edit{opacity:0}
+.selected{animation:select 8s ease infinite}.empty{animation:empty 8s ease infinite}
+.done{animation:done 8s ease infinite}.edit{animation:edit 8s ease infinite}
+@keyframes move{0%,48%{transform:translate(50px,145px);opacity:1}65%,91%{transform:translate(386px,145px);opacity:1}95%{transform:translate(386px,145px);opacity:0}96%{transform:translate(50px,145px);opacity:0}100%{transform:translate(50px,145px);opacity:1}}
+@keyframes select{0%,23%,96%,100%{opacity:0}29%,91%{opacity:1}}
+@keyframes empty{0%,23%,98%,100%{opacity:1}29%,94%{opacity:0}}
+@keyframes done{0%,58%,96%,100%{opacity:0}65%,91%{opacity:1}}
+@keyframes edit{0%,58%,98%,100%{opacity:1}65%,94%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.card,.selected,.empty,.edit,.done{animation:none}}
+</style>
+<rect x="12" y="12" width="736" height="302" rx="17" fill="#161b22" stroke="#30363d"/>
+<text x="36" y="53" font-size="23" font-weight="650">FB Auto Manager</text>
+<text x="724" y="51" text-anchor="end" class="small muted">Content planner</text>
+<path d="M13 73h734" stroke="#30363d"/>
+<g fill="#0d1117" stroke="#30363d"><rect x="36" y="93" width="322" height="194" rx="12"/><rect x="372" y="93" width="352" height="194" rx="12"/></g>
+<circle cx="58" cy="119" r="4" fill="#8b949e"/><text x="72" y="125" class="label">Drafts</text>
+<circle cx="394" cy="119" r="4" fill="#3fb950"/><text x="408" y="125" class="label">Scheduled</text>
+<g class="card">
+<rect width="292" height="123" rx="10" fill="#212830" stroke="#485361"/>
+<rect class="done" width="292" height="123" rx="10" fill="none" stroke="#3fb950"/>
+<text x="16" y="25" class="small muted">Facebook Page post</text>
+<text x="16" y="55" font-size="21" font-weight="600">Weekend update</text>
+<g transform="translate(16 73)"><rect width="260" height="33" rx="6" fill="#161b22"/>
+<g transform="translate(10 8)" fill="none" stroke="#a5afbb" stroke-width="1.5"><rect y="2" width="16" height="14" rx="2"/><path d="M0 7h16M4 0v4m8-4v4"/></g>
+<text x="36" y="22" class="small muted empty">Choose date and time</text><text x="36" y="22" class="small selected">24 Dec · 09:00</text>
+<path class="done" d="m234 16 5 5 10-11" fill="none" stroke="#3fb950" stroke-width="2.5"/>
+</g></g></svg>
