@@ -30,6 +30,8 @@ I build practical projects that connect AI, automation, and web development. My 
 
 An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
 
+![Animated workflow showing a Messenger question reaching the n8n agent, document retrieval in Supabase, reranking with Cohere, and the reply to Messenger.](./assets/chatbot-flow.svg)
+
 **Highlights:** document ingestion, vector search, reranking, and conversation memory.  
 **Built with:** `n8n` `Gemini` `Supabase` `Cohere` `PostgreSQL` `Meta Messenger`
 
