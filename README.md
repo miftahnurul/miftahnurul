@@ -6,7 +6,7 @@
 
 ### Building practical AI automation & web applications
 
-Final-year Informatics student at **Universitas Siber Asia**  
+**Universitas Siber Asia**  
 Based in **Purbalingga, Indonesia**
 
 **AI Agents · Workflow Automation · Full-stack Development**
