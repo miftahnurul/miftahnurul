@@ -1,4 +1,5 @@
 # Hi, I'm Miftah Nurul Khoiri
+![Animated AI workflow with glass panels lighting up as data flows through them](./assets/workflow-animation.gif)
 
 ## About me
 
