@@ -1,6 +1,5 @@
 # Hi, I'm Miftah Nurul Khoiri
-![Animated AI workflow with glass panels lighting up as data flows through them](./assets/workflow-animation.gif)
-
+<img width="2172" height="724" alt="Sampul LinkedIn futuristik dengan tagline AI" src="https://github.com/user-attachments/assets/6171b47e-6602-468b-a978-f8f7f01a9d78" />
 ## About me
 
 I build AI automation that turns ideas and direction into real solutions. My focus is practical systems for everyday work: n8n workflows, RAG chatbots that answer from a document knowledge base, and web dashboards that keep content and operations organized.
