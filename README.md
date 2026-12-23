@@ -1,5 +1,5 @@
 # Hi, I'm Miftah Nurul Khoiri
-<img width="2172" height="724" alt="Sampul LinkedIn futuristik dengan tagline AI" src="https://github.com/user-attachments/assets/6171b47e-6602-468b-a978-f8f7f01a9d78" />
+<img width="3456" height="1152" alt="Gemini_Generated_Image_b35a41101430cbca" src="https://github.com/user-attachments/assets/78cfae65-2515-4991-91ab-8034e0d418e1" />
 
 ## About me
 
