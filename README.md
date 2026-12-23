@@ -14,10 +14,10 @@ I build AI automation that turns ideas and direction into real solutions. My foc
 
 ## Featured projects
 
-### 
-
-
+### [Mouse Workspace](https://github.com/miftahnurul/mouse-workspace)
 A Windows app for sending one prompt to up to three AI profiles, comparing their answers side by side, checking Muse quota, and exporting selected results to Markdown.
+
+**Project:** [github.com/miftahnurul/mouse-workspace](https://github.com/miftahnurul/mouse-workspace)
 
 <img width="2688" height="1512" alt="Gemini_Generated_Image_e1b084c122161aa9" src="https://github.com/user-attachments/assets/da92e421-0352-4f74-9fb1-7e36e8f50e7a" />
 
@@ -29,6 +29,8 @@ A Windows app for sending one prompt to up to three AI profiles, comparing their
 ### [Public Service RAG Chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
 An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
+
+**Project:** [github.com/miftahnurul/n8n-public-service-rag-chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
 ![Animated n8n workflow for document indexing, retrieval, and Messenger replies](./assets/chatbot-flow.svg)
 
