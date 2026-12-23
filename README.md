@@ -14,12 +14,12 @@ I build AI automation that turns ideas and direction into real solutions. My foc
 
 ## Featured projects
 
-### <img width="2688" height="1512" alt="Gemini_Generated_Image_e1b084c122161aa9" src="https://github.com/user-attachments/assets/da92e421-0352-4f74-9fb1-7e36e8f50e7a" />
+### 
 
 
 A Windows app for sending one prompt to up to three AI profiles, comparing their answers side by side, checking Muse quota, and exporting selected results to Markdown.
 
-![Mouse Workspace profile list in the light theme](https://raw.githubusercontent.com/miftahnurul/mouse-workspace/main/docs/workspace.png)
+<img width="2688" height="1512" alt="Gemini_Generated_Image_e1b084c122161aa9" src="https://github.com/user-attachments/assets/da92e421-0352-4f74-9fb1-7e36e8f50e7a" />
 
 **Highlights:** multi-profile prompt comparison, separate browser sessions, quota checks, retry handling, and Markdown export.  
 **Built with:** `Python` `JavaScript` `HTML` `CSS` `Windows`
