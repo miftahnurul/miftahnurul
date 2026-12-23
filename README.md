@@ -32,7 +32,7 @@ An n8n workflow template that retrieves information from a document knowledge ba
 
 **Project:** [github.com/miftahnurul/n8n-public-service-rag-chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
-![Animated n8n workflow for document indexing, retrieval, and Messenger replies](./assets/chatbot-flow.svg?v=midnight-ember-3)
+![Animated n8n workflow for document indexing, retrieval, and Messenger replies](./assets/chatbot-flow.svg?v=midnight-ember-4)
 
 **Highlights:** document ingestion, vector search, reranking, and conversation memory.  
 **Built with:** `n8n` `Gemini` `Supabase` `Cohere` `PostgreSQL` `Meta Messenger`
