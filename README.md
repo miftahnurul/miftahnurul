@@ -14,6 +14,17 @@ I build AI automation that turns ideas and direction into real solutions. My foc
 
 ## Featured projects
 
+### [Mouse Workspace](https://github.com/miftahnurul/mouse-workspace)
+
+A Windows app for sending one prompt to up to three AI profiles, comparing their answers side by side, checking Muse quota, and exporting selected results to Markdown.
+
+![Mouse Workspace profile list in the light theme](https://raw.githubusercontent.com/miftahnurul/mouse-workspace/main/docs/workspace.png)
+
+**Highlights:** multi-profile prompt comparison, separate browser sessions, quota checks, retry handling, and Markdown export.  
+**Built with:** `Python` `JavaScript` `HTML` `CSS` `Windows`
+
+> Experimental release; Muse automation has been tested with simulated pages and may need updates when the Muse interface changes.
+
 ### [Public Service RAG Chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
 An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
@@ -25,21 +36,11 @@ An n8n workflow template that retrieves information from a document knowledge ba
 
 > Published as a sanitized portfolio template; deployment requires your own credentials and configuration.
 
-### [FB Auto Manager](https://github.com/miftahnurul/fb-auto-manager)
-
-A full-stack dashboard for planning Facebook Page content, managing drafts, organizing a scheduled post queue, and generating quote-card previews.
-
-![A Facebook Page draft receives a date and time and moves to the Scheduled queue.](./assets/fb-auto-manager.svg)
-
-**Highlights:** content bank, reply templates, activity logs, and SQLite persistence.  
-**Built with:** `React` `Node.js` `Express` `SQLite` `Tailwind CSS`
-
-> Public portfolio edition. The publishing integration is disabled.
-
 ### Other projects
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
+| [FB Auto Manager](https://github.com/miftahnurul/fb-auto-manager) | A dashboard for planning Facebook Page content and scheduled post queues | React · Node.js · Express · SQLite |
 | [Android Date Calculator](https://github.com/miftahnurul/calculate-date-android) | Calculates the difference between dates | Kotlin · Android Studio |
 | [Inventory Management](https://github.com/miftahnurul/php-crud-inventory) | A web app for managing inventory with CRUD operations | PHP · MySQL · Bootstrap 5 |
 | [E-commerce Frontend](https://github.com/miftahnurul/ecommerce-frontend-2022) | A static, multi-page storefront | HTML · Tailwind CSS |
