@@ -26,6 +26,19 @@ A Windows app for sending one prompt to up to three AI profiles, comparing their
 
 > Experimental release; Muse automation has been tested with simulated pages and may need updates when the Muse interface changes.
 
+### [Jurnal Trading](https://github.com/miftahnurul/webapp-jurnal-trading)
+
+A personal trading journal for tracking positions, visualizing daily and monthly trading results, and reviewing trading decisions through an interactive profit/loss calendar.
+
+**Project:** [github.com/miftahnurul/webapp-jurnal-trading](https://github.com/miftahnurul/webapp-jurnal-trading)
+
+[![Jurnal Trading dashboard with a monthly calendar and performance summary](https://raw.githubusercontent.com/miftahnurul/webapp-jurnal-trading/main/assets/dashboard.png)](https://github.com/miftahnurul/webapp-jurnal-trading)
+
+**Highlights:** daily and monthly P/L calculations, trade lifecycle management (Open, TP, SL, Manual), balance tracking, daily reviews, responsive light and dark themes, and persistent local data with JSON export.  
+**Built with:** `Python` `JavaScript` `HTML` `CSS` `SQLite`
+
+> Local-first application with an empty initial journal. The repository contains the application code and documentation.
+
 ### [Public Service RAG Chatbot](https://github.com/miftahnurul/n8n-public-service-rag-chatbot)
 
 An n8n workflow template that retrieves information from a document knowledge base and answers public-service questions through Meta Messenger.
