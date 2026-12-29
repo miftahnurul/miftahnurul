@@ -1,6 +1,8 @@
 # Hi, I'm Miftah Nurul Khoiri
 <img width="3456" height="1152" alt="Gemini_Generated_Image_b35a41101430cbca" src="https://github.com/user-attachments/assets/78cfae65-2515-4991-91ab-8034e0d418e1" />
 
+Portfolio: https://miftahnurul.pages.dev/
+
 ## About me
 
 I build AI automation that turns ideas and direction into real solutions. My focus is practical systems for everyday work: n8n workflows, RAG chatbots that answer from a document knowledge base, and web dashboards that keep content and operations organized.
